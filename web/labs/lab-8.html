@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Pakistan lab -8</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            <i class="bi bi-airplane"></i> Explore Pakistan
+        </a>
+
+        <!-- Toggle Button -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Content -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#destinations">Destinations</a>
+                </li>
+
+                <!-- Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#"
+                       data-bs-toggle="dropdown">
+                        Explore
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="dropdown-item" href="#destinations">
+                                Mountains
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#destinations">
+                                Lakes
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#destinations">
+                                Valleys
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+            <!-- Search Bar -->
+            <form class="d-flex ms-lg-3 mt-3 mt-lg-0">
+                <input class="form-control me-2"
+                       type="search"
+                       placeholder="Search destinations">
+
+                <button class="btn btn-outline-light" type="submit">
+                    <i class="bi bi-search"></i>
+                </button>
+            </form>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- HEADER SECTION -->
+<header class="bg-primary text-white text-center py-5">
+
+    <div class="container">
+
+        <h1 class="display-4 fw-bold">
+            Discover Beautiful Pakistan
+        </h1>
+
+        <p class="lead">
+            Explore mountains, valleys, lakes and amazing places.
+        </p>
+
+        <a href="#destinations" class="btn btn-warning btn-lg mt-3">
+            Explore Destinations
+            <i class="bi bi-arrow-right"></i>
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- ABOUT SECTION -->
+<section id="about" class="container py-5">
+
+    <div class="text-center">
+
+        <h2 class="fw-bold">Welcome to Explore Pakistan</h2>
+
+        <p class="text-secondary mt-3">
+            Pakistan is full of natural beauty, historical places and
+            unforgettable adventures. Discover your next travel destination
+            and enjoy the beauty of nature.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- DESTINATIONS SECTION -->
+<section id="destinations" class="bg-light py-5">
+
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-5">
+            Popular Destinations
+        </h2>
+
+        <!-- Bootstrap Grid -->
+        <div class="row g-4">
+
+            <!-- CARD 1 -->
+            <div class="col-12 col-sm-6 col-lg-4">
+
+                <div class="card h-100 shadow">
+
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
+                         class="card-img-top img-fluid"
+                         alt="Hunza mountains">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title fw-bold">Hunza Valley</h5>
+
+                        <p class="card-text text-secondary">
+                            Hunza is famous for beautiful mountains,
+                            peaceful surroundings and amazing landscapes.
+                        </p>
+
+                        <span class="badge bg-success mb-3">
+                            Mountain Valley
+                        </span>
+
+                        <a href="#" class="btn btn-primary w-100">
+                            <i class="bi bi-eye"></i> Explore More
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- CARD 2 -->
+            <div class="col-12 col-sm-6 col-lg-4">
+
+                <div class="card h-100 shadow">
+
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80"
+                         class="card-img-top img-fluid"
+                         alt="Skardu mountains">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title fw-bold">Skardu</h5>
+
+                        <p class="card-text text-secondary">
+                            Skardu offers beautiful lakes, high mountains
+                            and wonderful tourist attractions.
+                        </p>
+
+                        <span class="badge bg-info text-dark mb-3">
+                            Adventure
+                        </span>
+
+                        <a href="#" class="btn btn-primary w-100">
+                            <i class="bi bi-eye"></i> Explore More
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- CARD 3 -->
+            <div class="col-12 col-sm-6 col-lg-4">
+
+                <div class="card h-100 shadow">
+
+                    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80"
+                         class="card-img-top img-fluid"
+                         alt="Swat valley scenery">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title fw-bold">Swat Valley</h5>
+
+                        <p class="card-text text-secondary">
+                            Swat is known for green valleys, rivers,
+                            beautiful forests and attractive scenery.
+                        </p>
+
+                        <span class="badge bg-warning text-dark mb-3">
+                            Nature
+                        </span>
+
+                        <a href="#" class="btn btn-primary w-100">
+                            <i class="bi bi-eye"></i> Explore More
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- CARD 4 -->
+            <div class="col-12 col-sm-6 col-lg-4">
+
+                <div class="card h-100 shadow">
+
+                    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80"
+                         class="card-img-top img-fluid"
+                         alt="Naran Kaghan mountains">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title fw-bold">Naran Kaghan</h5>
+
+                        <p class="card-text text-secondary">
+                            Naran Kaghan is a popular destination with
+                            rivers, green hills and beautiful mountains.
+                        </p>
+
+                        <span class="badge bg-success mb-3">
+                            Tourism
+                        </span>
+
+                        <a href="#" class="btn btn-primary w-100">
+                            <i class="bi bi-eye"></i> Explore More
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- CARD 5 -->
+            <div class="col-12 col-sm-6 col-lg-4">
+
+                <div class="card h-100 shadow">
+
+                    <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=800&q=80"
+                         class="card-img-top img-fluid"
+                         alt="Natural landscape">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title fw-bold">Neelum Valley</h5>
+
+                        <p class="card-text text-secondary">
+                            Neelum Valley is a peaceful place with rivers,
+                            forests, mountains and beautiful natural views.
+                        </p>
+
+                        <span class="badge bg-primary mb-3">
+                            Relaxation
+                        </span>
+
+                        <a href="#" class="btn btn-primary w-100">
+                            <i class="bi bi-eye"></i> Explore More
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- CARD 6 -->
+            <div class="col-12 col-sm-6 col-lg-4">
+
+                <div class="card h-100 shadow">
+
+                    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80"
+                         class="card-img-top img-fluid"
+                         alt="Fairy Meadows scenery">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title fw-bold">Fairy Meadows</h5>
+
+                        <p class="card-text text-secondary">
+                            Fairy Meadows provides stunning mountain views
+                            and a memorable camping experience.
+                        </p>
+
+                        <span class="badge bg-danger mb-3">
+                            Camping
+                        </span>
+
+                        <a href="#" class="btn btn-primary w-100">
+                            <i class="bi bi-eye"></i> Explore More
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer id="contact" class="bg-dark text-white py-5">
+
+    <div class="container">
+
+        <div class="row text-center text-md-start">
+
+            <!-- Footer About -->
+            <div class="col-12 col-md-4 mb-4">
+
+                <h5 class="fw-bold">
+                    <i class="bi bi-airplane"></i> Explore Pakistan
+                </h5>
+
+                <p class="text-secondary">
+                    Discover beautiful places and create unforgettable memories.
+                </p>
+
+            </div>
+
+
+            <!-- Contact Details -->
+            <div class="col-12 col-md-4 mb-4">
+
+                <h5 class="fw-bold">Contact Us</h5>
+
+                <p>
+                    <i class="bi bi-envelope"></i>
+                    info@explorepakistan.com
+                </p>
+
+                <p>
+                    <i class="bi bi-telephone"></i>
+                    +92 300 1234567
+                </p>
+
+            </div>
+
+
+            <!-- Social Links -->
+            <div class="col-12 col-md-4 mb-4">
+
+                <h5 class="fw-bold">Follow Us</h5>
+
+                <a href="#" class="text-white fs-3 me-3">
+                    <i class="bi bi-facebook"></i>
+                </a>
+
+                <a href="#" class="text-white fs-3 me-3">
+                    <i class="bi bi-instagram"></i>
+                </a>
+
+                <a href="#" class="text-white fs-3 me-3">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+
+                <a href="#" class="text-white fs-3">
+                    <i class="bi bi-twitter-x"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <p class="text-center mb-0">
+            &copy; 2026 Explore Pakistan. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+</body>
+</html>
